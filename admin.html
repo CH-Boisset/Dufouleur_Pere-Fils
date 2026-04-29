@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Back-office | Dufouleur Père & Fils</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="index.html" class="brand">← Retour au site</a>
+      </div>
+    </header>
+
+    <main class="admin-main container">
+      <section class="admin-box" id="login-box">
+        <h1>Connexion back-office</h1>
+        <p>Protection simple côté client (à renforcer en production avec un serveur + session sécurisée).</p>
+        <label for="password">Mot de passe</label>
+        <input type="password" id="password" />
+        <button class="btn btn-primary" id="login-btn">Se connecter</button>
+      </section>
+
+      <section class="admin-box" id="admin-panel" hidden>
+        <h2>Gérer les vins</h2>
+        <label for="wine-name">Nom de la cuvée / appellation</label>
+        <input id="wine-name" />
+        <label for="wine-style">Type</label>
+        <input id="wine-style" placeholder="Rouge, Blanc..." />
+        <label for="wine-terroir">Terroir</label>
+        <input id="wine-terroir" />
+        <div class="admin-actions">
+          <button class="btn btn-primary" id="add-wine">Ajouter</button>
+          <button class="btn btn-secondary" id="clear-wines">Réinitialiser</button>
+        </div>
+        <ul id="admin-list"></ul>
+      </section>
+    </main>
+
+    <script src="admin.js"></script>
+  </body>
+</html>
