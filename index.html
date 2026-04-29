@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dufouleur Père & Fils | Caveau & Grands Vins de Bourgogne</title>
+    <meta
+      name="description"
+      content="Site vitrine officiel de Dufouleur Père & Fils : histoire, caveau, dégustations, gamme et contacts."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Aller au contenu</a>
+
+    <header class="site-header" id="accueil">
+      <div class="container nav-wrap">
+        <a href="#accueil" class="brand">
+          <img src="assets/logo.svg" alt="Logo Dufouleur Père & Fils" class="logo" />
+          <span>Dufouleur Père &amp; Fils</span>
+        </a>
+
+        <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">
+          Menu
+        </button>
+
+        <nav id="site-nav" class="site-nav" aria-label="Navigation principale">
+          <ul>
+            <li><a href="#histoire">Histoire</a></li>
+            <li><a href="#gamme">Gamme</a></li>
+            <li><a href="#visites">Visites</a></li>
+            <li><a href="#presence">Présence</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">Depuis plus de 400 ans</p>
+            <h1>Le prestige et le savoir-faire des Grands Vins de Bourgogne.</h1>
+            <p>
+              DUFOULEUR Père &amp; Fils perpétue une tradition familiale enracinée à Nuits-Saint-Georges,
+              entre héritage bourguignon et vinification moderne.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#visites">Visites &amp; dégustations</a>
+              <a class="btn btn-secondary" href="#contact">Nous contacter</a>
+            </div>
+          </div>
+          <div class="hero-blazon">
+            <img src="assets/blason.svg" alt="Armoiries Dufouleur Père & Fils" />
+          </div>
+        </div>
+      </section>
+
+      <section id="histoire" class="section section-alt">
+        <div class="container">
+          <h2>Une maison, une lignée, un terroir</h2>
+          <p>
+            Le nom DUFOULEUR provient probablement du métier de « fouleur de raisins », témoin d’un
+            savoir-faire ancestral en Bourgogne. En 1848, Symphorien DUFOULEUR fonde la maison de
+            négoce pour proposer un panel élargi d’appellations en France et à l’international.
+          </p>
+          <p>
+            Aujourd’hui, l’ambition reste inchangée : exprimer dans chaque vin la typicité, l’originalité
+            et le caractère unique des terroirs.
+          </p>
+        </div>
+      </section>
+
+      <section id="gamme" class="section">
+        <div class="container">
+          <h2>Nos appellations</h2>
+          <p>
+            Plus de 70 appellations, du Chablis au Beaujolais, en passant par les prestigieuses cuvées de
+            la Côte de Nuits.
+          </p>
+          <div class="wine-grid" id="wine-grid" aria-live="polite"></div>
+          <p class="note">Aucun prix n’est affiché sur ce site.</p>
+        </div>
+      </section>
+
+      <section id="visites" class="section section-alt">
+        <div class="container cards">
+          <article class="card">
+            <h3>Visites &amp; dégustations</h3>
+            <p>
+              Découvrez la marque dans notre boutique à Nuits-Saint-Georges et vivez une expérience
+              immersive autour des vins de Bourgogne.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Distribution France</h3>
+            <p>
+              La Maison Henri Maire France porte la marque sur le marché français via la vente directe,
+              foires et salons.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Distribution export</h3>
+            <p>
+              À l’international, Dufouleur Père &amp; Fils est représentée par la Compagnie des Vins
+              d’Autrefois.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="presence" class="section">
+        <div class="container">
+          <h2>Où nous trouver</h2>
+          <ul class="list">
+            <li><strong>Boutique :</strong> Nuits-Saint-Georges</li>
+            <li>
+              <strong>Contact découverte produit :</strong>
+              <a href="https://www.henri-maire.fr/fr/contact.r-501/formulaire.r-516/" target="_blank" rel="noopener noreferrer">Formulaire Henri Maire</a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h2>Contact</h2>
+          <p><strong>Service clients / Vente à domicile :</strong> 03 80 61 34 07</p>
+          <p>Lundi à jeudi : 8h30-12h30 / 13h30-16h30</p>
+          <p>Vendredi : 8h30-12h30 / 13h30-15h30</p>
+        </div>
+        <div>
+          <h2>Espace gestion</h2>
+          <p><a href="admin.html">Accéder au back-office</a></p>
+        </div>
+      </div>
+      <p class="copyright">© <span id="year"></span> Dufouleur Père &amp; Fils</p>
+    </footer>
+
+    <!-- Google Analytics : remplacez G-XXXXXXXXXX par votre identifiant -->
+    <!--
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    -->
+
+    <script src="script.js"></script>
+  </body>
+</html>
